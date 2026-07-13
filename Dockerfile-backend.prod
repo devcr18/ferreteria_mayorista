@@ -1,0 +1,26 @@
+# Utiliza una imagen mantenida de Java 21
+FROM eclipse-temurin:21-jdk-jammy
+
+# Instala curl para descargar wait-for-it y maven para compilar
+RUN apt-get update && apt-get install -y curl maven
+
+# Añade el script wait-for-it.sh para esperar que MySQL esté disponible
+ADD https://raw.githubusercontent.com/vishnubob/wait-for-it/master/wait-for-it.sh /usr/local/bin/wait-for-it.sh
+RUN chmod +x /usr/local/bin/wait-for-it.sh
+
+# Establece el directorio de trabajo
+WORKDIR /app
+
+# Copia el archivo pom.xml y descarga las dependencias de Maven en modo offline
+COPY backtiendavirtual/pom.xml ./
+RUN mvn dependency:go-offline
+
+# Copia todo el código fuente y compila el JAR
+COPY backtiendavirtual ./
+RUN mvn clean package -DskipTests
+
+# Expone el puerto 8080
+EXPOSE 8080
+
+# Comando para ejecutar la aplicación
+CMD ["wait-for-it.sh", "db:3306", "--", "java", "-jar", "target/ferreteria-mayorista-backend-1.0.0.jar"]

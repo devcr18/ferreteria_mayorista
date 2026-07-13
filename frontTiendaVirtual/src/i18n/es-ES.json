@@ -1,0 +1,86 @@
+{
+  "LoginPage": {
+    "title": "Acceso profesional",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "button.login": "Entrar al portal",
+    "link.register": "Crear cuenta cliente",
+    "not.registered": "¿No tienes cuenta mayorista?",
+    "error.username": "El usuario es requerido",
+    "error.password": "La contraseña es requerida",
+    "error.invalidCredentials": "Credenciales inválidas"
+  },
+  "RegisterPage": {
+    "title": "Alta de cliente mayorista",
+    "username": "Usuario",
+    "password": "Contraseña",
+    "email": "E-mail de compras",
+    "repeatPassword": "Repite la contraseña",
+    "button.register": "Solicitar alta",
+    "error.username": "Este campo es obligatorio",
+    "error.username.length": "El usuario debe contener entre 3 y 50 caracteres",
+    "error.email.required": "Este campo es obligatorio",
+    "error.email.length": "El e-mail debe contener entre 3 y 300 caracteres",
+    "error.email.invalid": "El formato del e-mail es inválido",
+    "error.password": "Este campo es obligatorio",
+    "error.password.length": "La contraseña debe contener entre 8 y 60 caracteres",
+    "error.repeatPassword": "Las contraseñas no coinciden",
+    "error.registrationFailed": "El usuario que intentas crear ya existe",
+    "has.account": "¿Ya tienes cuenta?",
+    "link.login": "Entrar",
+    "user.created1": "Cuenta creada correctamente",
+    "user.created2": "Vamos a redirigirte al acceso profesional"
+  },
+  "HomePage": {
+    "filterPrice": "Filtrar precios",
+    "newProducts": "Novedades mayoristas"
+  },
+  "Sidebar": {
+    "home": "Catálogo",
+    "beforeCart": "Panel de clientes",
+    "businessTools": "Panel de proveedores",
+    "adminTools": "Administración",
+    "privacyPolicy": "Política de compras",
+    "volumeDeals": "Ofertas por volumen",
+    "wholesaleOrders": "Pedidos al por mayor"
+  },
+  "beforeCart": {
+    "date": "Fecha del pedido",
+    "total": "Total del pedido"
+  },
+  "companyTools": {
+    "newProduct": "Crear producto mayorista",
+    "changeProduct": "Modificar producto mayorista"
+  },
+  "adminProductTools": {
+    "isBlocked": "¿Producto bloqueado?",
+    "blockProduct": "Bloquear producto"
+  },
+  "adminCartPerson": {
+    "isCompany": "¿Es proveedor?",
+    "isBlocked": "¿Cuenta bloqueada?",
+    "block": "Bloquear"
+  },
+  "privacyPage": {
+    "privacyPolicy": "Política de compras, condiciones de pedidos por volumen y protección de datos para clientes profesionales."
+  },
+  "cartPage": {
+    "product": "Producto",
+    "price": "Precio unitario",
+    "quantity": "Cantidad",
+    "subtotal": "Subtotal",
+    "update": "Actualizar",
+    "productTotal": "Unidades totales:",
+    "total": "Total:",
+    "finish": "Confirmar pedido ",
+    "cancel": "Cancelar",
+    "accept": "Aceptar",
+    "areUSure": "¿Estás seguro de que quieres confirmar este pedido mayorista?"
+  },
+  "card": {
+    "add": "Añadir lote"
+  },
+  "product": {
+    "add": "Añadir lote"
+  }
+}
